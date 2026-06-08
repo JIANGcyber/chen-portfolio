@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>AI助力营销活动搭建｜项目详情</title><style>
+:root{--blue:#1677ff;--text:#202124;--muted:#6f747b;--line:#e8eaed;--bg:#f6f7f9;}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;color:var(--text);background:var(--bg)}
+.topbar{position:sticky;top:0;z-index:10;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(24px,6vw,96px);background:rgba(246,247,249,.76);backdrop-filter:blur(18px);border-bottom:1px solid rgba(32,33,36,.08)}
+.back{text-decoration:none;color:var(--text);font-size:15px;font-weight:600;display:inline-flex;align-items:center;gap:8px}.top-title{color:#7a7f86;font-size:14px;letter-spacing:.02em}
+main{max-width:1280px;margin:0 auto;padding:90px clamp(56px,10vw,160px) 120px}.hero{display:block;margin-bottom:64px}.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-weight:700;font-size:16px;margin-bottom:28px}.kicker::before{content:"";width:48px;height:4px;border-radius:999px;background:var(--blue)}
+h1{margin:0;font-family:Montserrat,-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-size:36px;line-height:1.08;letter-spacing:-.035em;white-space:nowrap}.desc{margin:34px 0 0;max-width:820px;color:var(--muted);font-size:14px;line-height:1.9;font-weight:500}.image-list{display:flex;flex-direction:column;gap:36px}.project-image{margin:0;background:transparent;border-radius:0;overflow:visible;box-shadow:none;border:none}.project-image img{width:100%;height:auto;display:block;border-radius:0}.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.reveal.is-visible{opacity:1;transform:none}
+.like-section{display:flex;justify-content:center;margin:84px 0 0}.like-button{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:10px 18px;border:0;border-radius:999px;background:var(--blue);color:#fff;font-size:14px;font-weight:700;cursor:pointer;box-shadow:none;transition:background .2s ease,color .2s ease,transform .18s ease}.like-button svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;display:block}.like-button.is-liked{background:#e8eaed;color:#111}.like-button:active{transform:scale(.98)}.like-burst{position:absolute;top:-26px;left:50%;transform:translateX(-50%) translateY(8px);color:var(--blue);font-size:13px;font-weight:800;opacity:0;pointer-events:none}.like-button.like-pop{animation:likeButtonPop .42s cubic-bezier(.18,.8,.28,1.25)}.like-button.like-pop .like-icon{animation:likeIconPop .52s cubic-bezier(.18,.8,.28,1.25)}.like-button.like-pop::after{content:"";position:absolute;inset:-8px;border:1px solid var(--blue);border-radius:999px;opacity:0;animation:likeRing .52s ease-out}.like-button.like-pop .like-burst{animation:likeBurst .65s ease-out}.like-button.is-liked .like-burst{color:#111}@keyframes likeButtonPop{0%{transform:scale(1)}45%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes likeIconPop{0%{transform:translateY(0) rotate(0)}40%{transform:translateY(-4px) rotate(-8deg)}100%{transform:translateY(0) rotate(0)}}@keyframes likeRing{0%{opacity:.5;transform:scale(.92)}100%{opacity:0;transform:scale(1.18)}}@keyframes likeBurst{0%{opacity:0;transform:translateX(-50%) translateY(8px)}35%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-10px)}}
+@media(max-width:720px){.topbar{height:64px;padding:0 20px}.top-title{display:none}main{padding:60px 20px 90px}h1{font-size:28px;white-space:normal}.desc{font-size:13px;margin-top:22px}.image-list{gap:22px}}
+</style></head>
+<body>
+<header class="topbar"><a class="back" href="index.html#operational-design">← 返回首页</a><div class="top-title">Project Detail</div></header>
+<main>
+  <section class="hero reveal">
+    <div class="kicker">Project Detail</div>
+    <h1>AI助力营销活动搭建</h1>
+    <p class="desc">包含马蜂窝时期的运营类活动设计，覆盖活动主视觉、专题页、营销资源位及活动传播视觉等内容。</p>
+  </section>
+  <section class="image-list">
+    <figure class="project-image reveal"><img src="project-ai-marketing-assets/01-project-introduction.png" alt="AI助力营销活动搭建：项目介绍" loading="eager" fetchpriority="high" /></figure>
+    <figure class="project-image reveal"><img src="project-ai-marketing-assets/02-structure.png" alt="AI助力营销活动搭建：需求分析与结构设计" loading="lazy" /></figure>
+    <figure class="project-image reveal"><img src="project-ai-marketing-assets/03-ai-building-process.png" alt="AI助力营销活动搭建：AI参与视觉构建过程" loading="lazy" /></figure>
+    <figure class="project-image reveal"><img src="project-ai-marketing-assets/04-final-results.png" alt="AI助力营销活动搭建：最终效果与效率提升" loading="lazy" /></figure>
+  </section>
+  <section class="like-section" aria-label="点赞">
+    <button class="like-button" id="likeButton" type="button" aria-label="点赞"><span class="like-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 22H4.8C3.8 22 3 21.2 3 20.2v-7.4C3 11.8 3.8 11 4.8 11H7v11Z"/><path d="M7 11l4.2-7.2c.55-.95 1.95-.73 2.18.34l.15.72c.24 1.13.1 2.3-.4 3.34L12.2 10h5.62c1.55 0 2.7 1.43 2.36 2.94l-1.25 5.6C18.55 20.3 17 21.55 15.2 21.55H7V11Z"/></svg></span><span class="like-burst" aria-hidden="true">+1</span><span class="like-count" id="likeCount">0</span></button>
+  </section>
+</main>
+<script>
+const io=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('is-visible')})},{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const likeButton=document.getElementById('likeButton');const likeCount=document.getElementById('likeCount');const likeKey='project-ai-marketing-liked';const countKey='project-ai-marketing-like-count';let liked=localStorage.getItem(likeKey)==='true';let count=Number(localStorage.getItem(countKey)||0);function renderLike(){likeCount.textContent=String(count);likeButton.classList.toggle('is-liked',liked)}renderLike();likeButton.addEventListener('click',()=>{liked=!liked;count=Math.max(0,count+(liked?1:-1));localStorage.setItem(likeKey,String(liked));localStorage.setItem(countKey,String(count));renderLike();likeButton.classList.remove('like-pop');void likeButton.offsetWidth;likeButton.classList.add('like-pop');setTimeout(()=>likeButton.classList.remove('like-pop'),650)});
+</script>
+</body></html>
